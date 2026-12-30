@@ -6,7 +6,7 @@
 [![GitHub Pages](https://img.shields.io/badge/Web%20App-Live-emerald)](https://zintradev.github.io/foliant/)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-29abe0?logo=ko-fi&logoColor=white)](https://ko-fi.com/zintradev)
 
-[![Deploy Web to GitHub Pages](https://github.com/Zintradev/foliant/actions/workflows/deploy-web.yml/badge.svg?branch=main)](https://github.com/Zintradev/foliant/actions/workflows/deploy-web.yml)
+[![Deploy Web to GitHub Pages](https://github.com/Zintradev/foliant/actions/workflows/deploy-web.yml/badge.svg)](https://github.com/Zintradev/foliant/actions/workflows/deploy-web.yml)
 [![Foliant CI](https://github.com/Zintradev/foliant/actions/workflows/ci.yml/badge.svg)](https://github.com/Zintradev/foliant/actions/workflows/ci.yml)
 [![Build Desktop Release](https://github.com/Zintradev/foliant/actions/workflows/build-desktop.yml/badge.svg)](https://github.com/Zintradev/foliant/actions/workflows/build-desktop.yml)
 
